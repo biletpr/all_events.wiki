@@ -1,0 +1,12 @@
+The Scorpions’ Coming Home — 60 Years Tour will stop in Abu Dhabi on October 21, 2025, at 8:00 PM, for a major concert at Etihad Arena. The event celebrates the band’s remarkable 60-year career and promises to be one of the city’s top live performances of the year. Tickets for the Scorpions’ concert in Abu Dhabi are already on sale [on the website](https://biletprivet.com/en/abu-dabi/events/285344). Don’t wait — book now to witness rock history in the making.
+Formed in 1965 in Hanover by guitarist Rudolf Schenker, Scorpions have earned their place among the world’s most influential rock bands. Their journey gained momentum with the arrival of vocalist Klaus Meine in 1969, whose voice defined their sound. The group’s early albums — Lonesome Crow (1972) and Fly to the Rainbow (1974) — reflected a progressive approach. With Uli Jon Roth on guitar, their shift to melodic hard rock took shape in Virgin Killer (1976) and Taken by Force (1977).
+
+![Scorpions tickets for Abu Dhabi show at Etihad Arena available now](https://i.postimg.cc/fR35BHDY/maxresdefault.jpg)
+
+Their international breakthrough came with Lovedrive in 1979, featuring new guitarist Matthias Jabs and hit tracks like “Holiday” and “Always Somewhere.” The band dominated the 1980s with several platinum records and massive global tours, solidifying their place in rock’s upper echelon.
+1990’s Crazy World introduced the legendary “Wind of Change,” a song that captured the spirit of a transforming world. In 1992, they earned the World Music Award for being Germany’s most successful rock band. Albums like Face the Heat (1993) and Pure Instinct (1996) pushed their sound in bold new directions.
+
+![Live in Abu Dhabi: Scorpions Etihad Arena concert tickets on sale](https://i.postimg.cc/sgtm8pgq/scale-1200.jpg)
+
+Scorpions remained active in the 2000s with Unbreakable (2004) and Sting in the Tail (2010). Although they once planned to retire, the band continued with renewed passion, releasing Return to Forever (2015) and Rock Believer (2022), proving their place in modern rock is as strong as ever. Their global fanbase remains loyal, and their live shows continue to captivate audiences across all continents.
+Sharing the stage with Scorpions in Abu Dhabi will be Judas Priest, the pioneering British band that helped shape heavy metal in the 1970s. Together, they will deliver an explosive, career-spanning set that no true rock fan should miss.
